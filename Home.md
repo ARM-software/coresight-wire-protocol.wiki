@@ -1,6 +1,6 @@
 
 
-[CoreSight SoC-600](https://developer.arm.com/ip-products/system-ip/coresight-debug-and-trace/coresight-components/coresight-soc-600) provides features that allow platforms to implement Debug and Trace functionality over a "Functional I/O" interface (as opposed to [JTAG/SWD, HSSTP or other traditional debug and trace interfaces](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0499b/BEHGJECH.html)).
+[CoreSight SoC-600](https://developer.arm.com/ip-products/system-ip/coresight-debug-and-trace/coresight-components/coresight-soc-600) provides features that allow platforms to implement Debug and Trace functionality over a "Functional I/O" interface (as opposed to JTAG/SWD, HSSTP or [other traditional debug and trace interfaces](https://developer.arm.com/docs/100956/latest/arm-dstream-target-interface-connections)).
 
 
 This allows high-speed functional interfaces (e.g. Ethernet, USB, PCIe, etc) that are already in the SoC to provide debug and trace. The debug and trace data can then be consumed by a host, e.g. a common PC (without the use of a traditional debug/trace probe), or by other specialized debug/trace hardware.
