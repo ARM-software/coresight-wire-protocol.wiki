@@ -9,7 +9,7 @@ This allows high-speed functional interfaces (e.g. Ethernet, USB, PCIe, etc) tha
 A SoC-600 primer for Functional I/O
 ---------------------
 
-The Coresight SoC-600 describes describes, as part of Arm Debug Interface Version 6 (ADIv6), a revised Debug Access Port (DAP) architecture. A memory mapped Access Port (AP) which can provide debug facilities can be accessed by a PE.
+The Coresight SoC-600 describes, as part of Arm Debug Interface Version 6 (ADIv6), a revised Debug Access Port (DAP) architecture. A memory mapped Access Port (AP) which can provide debug facilities can be accessed by a PE.
 
 CoreSight SoC-600 also describes a new CoreSight ETR (Embedded Trace Router) mode that can be used for streaming trace. An ETR can use RAM on the platform as a trace buffer. It can issue a hardware interrupt on a certain buffer fill level, which is processed by a PE (Processing Element) to transmit trace over the Functional I/O.
 ​
