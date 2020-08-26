@@ -110,6 +110,6 @@ Once a new debug/trace probe implementation has been added to a Configuration Da
 The README in this repository and the following links can provide further guidance:
 
 
-[Debug and Trace over Functional IO](https://developer.arm.com/docs/101470/1900/debugging-embedded-systems/debug-and-trace-over-functional-io)
+[Debug and Trace over Functional IO](https://developer.arm.com/documentation/101470/latest/Debugging-Embedded-Systems/Debug-and-trace-over-functional-I-O)
 
-[Add a debug connection over Functional IO](https://developer.arm.com/docs/101470/1900/platform-configuration/debug-hardware-configuration/add-a-debug-connection-over-functional-io)
+[Add a debug connection over Functional IO](https://developer.arm.com/documentation/101470/latest/Using-Debug-Probes-with-Arm-Development-Studio/Debug-Hardware-configuration/Add-a-debug-connection-over-functional-I-O)
